@@ -1,0 +1,10 @@
+edge-tts
+numpy
+scipy
+pyserial
+scikit-learn
+sounddevice
+soundfile
+SpeechRecognition
+torch
+transformers
